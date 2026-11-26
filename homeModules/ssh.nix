@@ -19,6 +19,7 @@
     enable = true;
     enableDefaultConfig = false;
     settings."*" = {
+      IdentityAgent = "~/.ssh/proton-pass-ssh-agent.sock";
       Include = "config.d/*";
     };
   };
