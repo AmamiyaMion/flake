@@ -18,13 +18,7 @@
   programs.ssh = {
     enable = true;
     enableDefaultConfig = false;
-    # 1Password SSH Agent
-    # extraConfig = ''
-    #   Host *
-    #       IdentityAgent ~/.1password/agent.sock
-    # '';
     settings."*" = {
-      IdentityAgent = "~/.1password/agent.sock";
       Include = "config.d/*";
     };
   };
