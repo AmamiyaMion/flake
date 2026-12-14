@@ -18,8 +18,13 @@
   programs.ssh = {
     enable = true;
     enableDefaultConfig = false;
+    # 1Password SSH Agent
+    # extraConfig = ''
+    #   Host *
+    #       IdentityAgent ~/.1password/agent.sock
+    # '';
     settings."*" = {
-      IdentityAgent = "~/.ssh/proton-pass-ssh-agent.sock";
+      IdentityAgent = "~/.1password/agent.sock";
       Include = "config.d/*";
     };
   };
