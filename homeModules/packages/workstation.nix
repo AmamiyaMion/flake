@@ -20,6 +20,8 @@
       winetricks
       pi-coding-agent
       splayer-next
+      antigravity-cli
+      antigravity-ide-fhs
     ]
   );
 }
