@@ -19,6 +19,7 @@
       emacs
       qbittorrent-enhanced
       fzf
+      mion-nur.keeper-password-manager
     ]
   );
 
