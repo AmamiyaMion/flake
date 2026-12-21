@@ -16,7 +16,7 @@ machine.
 | --- | --- | --- | --- |
 | `astra` | `aarch64-linux` | Sway | Raspberry Pi 4 |
 | `elena` | `x86_64-linux` | Sway | Xiaomi TM1607 |
-| `celeste` | `x86_64-linux` | GNOME | Lenovo IdeaPad 15ACH6 |
+| `celeste` | `x86_64-linux` | KDE Plasma | Lenovo IdeaPad 15ACH6 |
 
 Each host combines a configuration in `nixosConfigurations/` with its matching
 hardware definition in `hardwares/`. The flake discovers these configurations
