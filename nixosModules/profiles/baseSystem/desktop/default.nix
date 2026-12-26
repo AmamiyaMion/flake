@@ -67,6 +67,7 @@
       wl-clipboard
       android-tools
       kdePackages.kleopatra
+      bitwarden-desktop
     ]
   );
 
